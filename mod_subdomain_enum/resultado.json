@@ -1,0 +1,207 @@
+{
+  "tool": "mod_subdomain_enum",
+  "target": "nmap.org",
+  "total_found": 40,
+  "results": [
+    {
+      "subdomain": "www.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "mail.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "remote.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "blog.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "webmail.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "server.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "ns1.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "ns2.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "smtp.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "vpn.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "m.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "shop.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "ftp.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "mail2.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "test.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "portal.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "ns.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "ww1.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "host.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "support.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "dev.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "web.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "bbs.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "ww42.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "mx.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "email.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "cloud.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "1.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "mail1.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "2.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "admin.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "forum.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "db.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "mysq;.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "vpn1.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "api.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "cdn.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "app.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "staging.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    },
+    {
+      "subdomain": "demo.nmap.org",
+      "ip": "50.116.1.184",
+      "source": "DNS Bruteforce"
+    }
+  ]
+}

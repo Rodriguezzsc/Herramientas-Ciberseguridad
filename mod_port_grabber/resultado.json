@@ -1,0 +1,26 @@
+{
+  "tool": "mod_port_grabber",
+  "target": "127.0.0.1",
+  "results": [
+    {
+      "port": 111,
+      "status": "OPEN",
+      "banner": ""
+    },
+    {
+      "port": 139,
+      "status": "OPEN",
+      "banner": ""
+    },
+    {
+      "port": 445,
+      "status": "OPEN",
+      "banner": ""
+    },
+    {
+      "port": 631,
+      "status": "OPEN",
+      "banner": ""
+    }
+  ]
+}

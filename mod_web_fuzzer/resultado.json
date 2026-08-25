@@ -1,0 +1,13 @@
+{
+  "tool": "mod_web_fuzzer",
+  "target": "http://192.168.1.1",
+  "total_found": 1,
+  "results": [
+    {
+      "path": "/sitemap.xml",
+      "full_url": "http://192.168.1.1/sitemap.xml",
+      "status": 200,
+      "size": 203
+    }
+  ]
+}

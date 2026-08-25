@@ -1,0 +1,14 @@
+{
+  "tool": "mod_sqli_xss_checker",
+  "target": "http://127.0.0.1:8000/?artist=1",
+  "total_vulnerabilities": 1,
+  "results": [
+    {
+      "type": "SQLi",
+      "parameter": "artist",
+      "status": "VULNERABLE",
+      "evidence": "Firma detectada: 'you have an error in your sql syntax'",
+      "payload": "'"
+    }
+  ]
+}
